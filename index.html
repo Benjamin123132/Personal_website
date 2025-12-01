@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Brand | Tech Future</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto+Mono:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 粒子特效画布 -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="logo">NEXUS</div>
+        <ul class="nav-links">
+            <li><a href="#home">首页</a></li>
+            <li><a href="#about">关于</a></li>
+            <li><a href="#works">作品</a></li>
+            <li><a href="#articles">文章</a></li>
+            <li><a href="#contact">联系</a></li>
+        </ul>
+    </nav>
+
+    <!-- 个人介绍 (Hero Section) -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="glitch-wrapper">
+                <h1 class="glitch" data-text="FUTURE CREATOR">FUTURE CREATOR</h1>
+            </div>
+            <p class="subtitle">探索科技与设计的边界</p>
+            <div class="profile-card">
+                <!-- 占位图: 请替换为 images/avatar.jpg -->
+                <div class="avatar-container">
+                    <img src="images/avatar.jpg" alt="Avatar" onerror="this.src='https://via.placeholder.com/150/00d2ff/000000?text=AVATAR'">
+                </div>
+                <div class="bio">
+                    <h2>ALEX CHEN</h2>
+                    <p>全栈开发者 / UI设计师 / 科技博主</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 个人视频展示 -->
+    <section id="video-section" class="section-container">
+        <h2 class="section-title">VISUAL LOG</h2>
+        <div class="video-wrapper">
+            <iframe src="https://www.youtube.com/embed/aGrlQBwDm0Q?si=NX4vrD39OopEFn5B" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+    </section>
+
+
+
+
+
+    <!-- 作品展示 -->
+    <section id="works" class="section-container">
+        <h2 class="section-title">PROJECTS</h2>
+        <div class="grid-container">
+            <!-- 作品 1 -->
+            <div class="card">
+                <div class="card-image">
+                    <!-- 占位图: 请替换为 images/work_1.jpg -->
+                    <img src="images/work_1.jpg" alt="Project 1" onerror="this.src='https://via.placeholder.com/400x300/111111/00d2ff?text=WORK+01'">
+                </div>
+                <div class="card-content">
+                    <h3>Cyber Interface</h3>
+                    <p>下一代用户交互界面设计概念。</p>
+                </div>
+            </div>
+            <!-- 作品 2 -->
+            <div class="card">
+                <div class="card-image">
+                    <!-- 占位图: 请替换为 images/work_2.jpg -->
+                    <img src="images/work_2.jpg" alt="Project 2" onerror="this.src='https://via.placeholder.com/400x300/111111/00d2ff?text=WORK+02'">
+                </div>
+                <div class="card-content">
+                    <h3>Neon City 3D</h3>
+                    <p>基于WebGL的赛博朋克城市漫游体验。</p>
+                </div>
+            </div>
+            <!-- 作品 3 -->
+            <div class="card">
+                <div class="card-image">
+                    <!-- 占位图: 请替换为 images/work_3.jpg -->
+                    <img src="images/work_3.jpg" alt="Project 3" onerror="this.src='https://via.placeholder.com/400x300/111111/00d2ff?text=WORK+03'">
+                </div>
+                <div class="card-content">
+                    <h3>AI Assistant</h3>
+                    <p>智能语音助手的视觉形象与交互逻辑。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 文章展示 -->
+    <section id="articles" class="section-container">
+        <h2 class="section-title">THOUGHTS</h2>
+        <div class="article-list">
+            <!-- 新增文章 -->
+            <article class="article-item">
+                <div class="article-thumb">
+                    <!-- 占位图: 请替换为 images/article_strategy.jpg -->
+                    <img src="images/article_strategy.jpg" alt="Strategic Power" onerror="this.src='https://via.placeholder.com/300x200/111111/ff0099?text=STRATEGY'">
+                </div>
+                <div class="article-info">
+                    <h3>我们应该拥有怎样的护城河？读《战略7力》下</h3>
+                    <p class="date">2025.12.01</p>
+                    <p class="excerpt">拆解关键战略力量：转换成本、品牌效应、垄断性资源与流程优势，它们藏在生意的细节里，决定企业的生存厚度...</p>
+                    <a href="https://mp.weixin.qq.com/s/G5MPiT0VgBh7RdXTLb3Ynw" target="_blank" class="read-more">READ MORE_</a>
+                </div>
+            </article>
+            <!-- 文章 1 -->
+            <article class="article-item">
+                <div class="article-thumb">
+                    <!-- 占位图: 请替换为 images/article_1.jpg -->
+                    <img src="images/article_1.jpg" alt="Article 1" onerror="this.src='https://via.placeholder.com/300x200/111111/ff0099?text=ARTICLE+01'">
+                </div>
+                <div class="article-info">
+                    <h3>元宇宙中的数字身份构建</h3>
+                    <p class="date">2023.10.24</p>
+                    <p class="excerpt">探讨Web3时代个人品牌的数字化转型与虚拟形象的重要性...</p>
+                    <a href="#" class="read-more">READ MORE_</a>
+                </div>
+            </article>
+            <!-- 文章 2 -->
+            <article class="article-item">
+                <div class="article-thumb">
+                    <!-- 占位图: 请替换为 images/article_2.jpg -->
+                    <img src="images/article_2.jpg" alt="Article 2" onerror="this.src='https://via.placeholder.com/300x200/111111/ff0099?text=ARTICLE+02'">
+                </div>
+                <div class="article-info">
+                    <h3>沉浸式网页设计趋势</h3>
+                    <p class="date">2023.09.15</p>
+                    <p class="excerpt">分析2024年即将流行的网页交互动效与视觉风格...</p>
+                    <a href="#" class="read-more">READ MORE_</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 NEXUS. All Rights Reserved.</p>
+            <div class="social-links">
+                <a href="#">TWITTER</a>
+                <a href="#">GITHUB</a>
+                <a href="#">DRIBBBLE</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
